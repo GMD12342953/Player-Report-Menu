@@ -1,0 +1,36 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "Report Menu RP v26.12.0",
+		"description": "Report Menu Resource Pack\nAuthors: GMD12342953, Huyfast",
+		"uuid": "1a5469e5-1870-4403-9518-5d3f88f36578",
+		"version": [26, 12, 0],
+		"min_engine_version": [1, 21, 130]
+	},
+	"modules": [
+		{
+			"description": "Report Menu",
+			"type": "resources",
+			"uuid": "55c21d3d-dca6-4ec2-bccc-fe840958524c",
+			"version": [1, 0, 0]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "b6e4007c-a278-467d-990f-80fc3e0c02d8",
+			"version": [26, 12, 0]
+		}
+	],
+	"subpacks": [
+		{
+			"folder_name": "nocustom",
+			"name": "No Custom UI",
+			"memory_performance_tier": 0
+		},
+		{
+			"folder_name": "withcustom",
+			"name": "Have Custom UI",
+			"memory_performance_tier": 1
+		}
+	]
+}
