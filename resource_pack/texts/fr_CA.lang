@@ -1,0 +1,159 @@
+ft:report.welcome=§eMerci d'avoir installé §6Player Report Menu par GMD12342953, Huyfast !
+
+ft:report.cmd_report=Signaler un joueur
+ft:report.cmd_admin=Outils d'administration
+ft:report.cmd_reset=Supprimer toutes les données de signalement (administrateur uniquement)
+ft:report.anonymous=Anonyme
+ft:report.report_title=SIGNALER UN JOUEUR
+ft:report.report_player_select=Sélectionnez le joueur à signaler :
+ft:report.forgot_name_option=Je ne me souviens plus du nom
+ft:report.report_reason_hack=Utilisation de logiciels de piratage ou triche
+ft:report.report_reason_exploit=Exploitation de bugs du jeu
+ft:report.report_reason_spam=Spam ou langage offensant
+ft:report.report_reason_ads=Publicité
+ft:report.report_reason_impersonation=Usurpation d'identité
+ft:report.report_reason_skin=Inapproprié skin
+ft:report.report_reason_other=Autre comportement inapproprié
+ft:report.report_description_label=Décrire le comportement inapproprié :
+ft:report.report_description_placeholder=Activer (Autre comportement) lors de la rédaction !
+
+ft:report.report_severity_label=Niveau de gravité
+ft:report.report_submit=Envoyer le rapport
+ft:report.forgot_title=SIGNALER UN JOUEUR
+ft:report.forgot_desc_label=Décrire le joueur que vous souhaitez signaler :
+ft:report.forgot_desc_placeholder=Exemple : Peau, Cheveux, Vêtements, Couleur principale, ...
+ft:report.forgot_cape=Ce joueur porte-t-il une cape ou un accessoire dorsal ?
+
+ft:report.forgot_animated=Ce joueur a-t-il une animation de peau ?
+
+ft:report.forgot_location_label=Où avez-vous vu ce joueur ? ft:report.forgot_location_placeholder=Exemple : Lobby, Boutique, Jeu, ...
+ft:report.admin_title=MENU ADMINISTRATEUR
+ft:report.admin_kick=Exclure
+ft:report.admin_track=Suivi
+ft:report.admin_reports=Rapports de joueurs
+ft:report.admin_settings=Paramètres
+ft:report.admin_betakill=EXCLUSION
+ft:report.betakill_choose=Choisir un joueur
+ft:report.betakill_submit=Envoyer
+ft:report.kick_title=EXCLUER UN JOUEUR
+ft:report.kick_select=Sélectionner un joueur
+ft:report.kick_reason=Saisir le motif :
+ft:report.kick_reason_placeholder=Saisir ici...
+ft:report.kick_no_players=§cAucun joueur disponible pour être exclu !
+
+ft:report.track_title=LECTEUR DE PISTE
+ft:report.track_select=Sélectionner un lecteur
+ft:report.track_no_players=§cAucun lecteur disponible pour la lecture !
+
+ft:report.manage_title=GÉRER LES RAPPORTS
+ft:report.manage_body=%1$s/%2$s rapports en attente
+ft:report.manage_body_2=§7Sélectionnez un rapport pour afficher les détails :
+ft:report.manage_view_all=AFFICHER TOUS LES RAPPORTS
+ft:report.manage_exit=QUITTER
+ft:report.details_title=RAPPORT N°%1$s
+ft:report.details_reporter=Déclarant
+ft:report.details_reported=Joueur signalé
+ft:report.details_time=Heure
+ft:report.details_severity=Gravité
+ft:report.details_reasons=Motifs
+ft:report.details_description=Description du joueur
+ft:report.details_location=Vu à
+ft:report.details_cape=A un cape
+ft:report.details_animated=Possède une apparence animée
+ft:report.details_status=Statut
+ft:report.details_pending=En attente
+ft:report.details_resolved=Résolu
+ft:report.details_resolved_by=Résolu par
+ft:report.details_resolved_at=Résolu à
+ft:report.details_action_resolve=RÉSOLU
+ft:report.details_action_kick=EXCLUER
+ft:report.details_action_delete=SUPPRIMER LE RAPPORT
+ft:report.details_back=RETOUR
+ft:report.delete_confirm_title=SUPPRIMER LE RAPPORT N°%1$s
+ft:report.delete_confirm_body=§cSupprimer ce rapport ?
+
+ft:report.delete_confirm_body_2=§r
+ft:report.delete_confirm_body_3=§fJoueur signalé : §e%1$s
+ft:report.delete_confirm_body_4=§fMotifs : §e%2$s
+ft:report.delete_confirm_body_5=§r
+ft:report.delete_confirm_body_6=§cCette action est irréversible !
+
+ft:report.delete_confirm_yes=OUI, SUPPRIMER LE RAPPORT
+ft:report.delete_confirm_no=NON, RETOUR
+ft:report.viewall_title=TOUS LES RAPPORTS
+ft:report.viewall_body=§eNombre total de rapports : %1$s
+ft:report.viewall_body_2=§7Sélectionnez pour afficher :
+ft:report.viewall_pending=EN ATTENTE
+ft:report.viewall_resolved=RÉSOLU
+ft:report.viewall_by_player=PAR JOUEUR
+ft:report.viewall_back=RETOUR
+ft:report.playerlist_title=RAPPORTS PAR JOUEUR
+ft:report.playerlist_body=§eTotal : %1$s joueurs
+ft:report.playerlist_body_2=§7Sélectionnez pour afficher les détails :
+ft:report.playerlist_item=§7%1$s rapports (%2$s) En attente)
+ft:report.timezone_title=PARAMÈTRES DE FUSEAU HORAIRE
+ft:report.timezone_body=§7Fuseau horaire actuel : §e%1$s
+ft:report.timezone_body_2=§7Décalage : §bUTC%2$s
+ft:report.timezone_body_3=§r
+ft:report.timezone_body_4=§7Sélectionnez une option ci-dessous :
+ft:report.timezone_change=Changer de fuseau horaire
+ft:report.timezone_about=À propos
+ft:report.timezone_back=Retour
+ft:report.timezone_change_title=CHANGER DE FUSEAU HORAIRE
+ft:report.timezone_select=§7Sélectionnez un fuseau horaire :
+ft:report.timezone_current=Actuel
+ft:report.timezone_about_title=À PROPOS DU FUSEAU HORAIRE
+ft:report.timezone_about_body=§6Fuseau horaire Paramètres
+ft:report.timezone_about_body_2=§r
+ft:report.timezone_about_body_3=§fFuseau horaire actuel : §e%1$s
+ft:report.timezone_about_body_4=§fDécalage : §bUTC%2$s
+ft:report.timezone_about_body_5=§r
+ft:report.timezone_about_body_6=§7Les heures de rapport utilisent ce fuseau horaire.
+
+ft:report.timezone_about_body_7=Vous pouvez le modifier dans les paramètres.
+
+ft:report.admin_notification_title=§l§6[SYSTÈME DE RAPPORT]§r §eNouveau rapport reçu !
+
+ft:report.admin_notification_header=§7Détails du rapport :
+
+ft:report.admin_notification_reporter=§7Déclarant : §f%1$s
+ft:report.admin_notification_reported=§7Signalé : §f%1$s
+ft:report.admin_notification_severity=§7Gravité : §c%1$s/10
+ft:report.admin_notification_time=§7Heure : §f%1$s
+ft:report.admin_notification_reasons=§7Motifs : §f%1$s
+ft:report.admin_notification_action=§aUtilisez §b/ft:admin§a pour gérer les signalements
+ft:report.msg_cooldown_seconds=§cVeuillez patienter %1$s secondes avant de signaler à nouveau !
+
+ft:report.msg_cannot_report_self=§cVous ne pouvez pas vous signaler vous-même !
+
+ft:report.msg_select_reason=§cVeuillez choisir au moins un motif ! ft:report.msg_enable_other=§cVeuillez activer le comportement alternatif !
+
+ft:report.msg_enter_description=§Veuillez entrer une description !
+
+ft:report.msg_describe_player=§cVeuillez décrire le joueur !
+
+ft:report.msg_enter_location=§cVeuillez indiquer où vous l'avez vu !
+
+ft:report.msg_report_submitted=§aRapport pour %1$s soumis
+
+ft:report.msg_anonymous_submitted=§aRapport anonyme soumis
+
+ft:report.msg_no_permission=§cVous n'êtes pas autorisé !
+
+ft:report.msg_admin_tag_needed=§cVous devez avoir la balise « admin » pour utiliser cette commande !
+
+ft:report.msg_no_reports=§aAucun rapport dans le système !
+
+ft:report.msg_no_pending=§aAucun rapport en attente !
+
+ft:report.msg_no_resolved=§aAucun rapport résolu !
+
+ft:report.msg_marked_resolved=§aRapport n° %1$s marqué comme résolu !
+
+ft:report.msg_kicked_player=§aJoueur n° %1$s exclu !
+
+ft:report.msg_cannot_kick=§cImpossible d'exclure le joueur n° %1$s !
+
+ft:report.msg_deleted_report=§aRapport n° %1$s supprimé !
+
+ft:report.msg_timezone_changed=§a✓ Fuseau horaire modifié : §e%1$s

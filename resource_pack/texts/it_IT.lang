@@ -1,0 +1,161 @@
+ft:report.welcome=§eGrazie per aver installato §6Player Report Menu di GMD12342953, Huyfast!
+
+ft:report.cmd_report=Segnala un giocatore
+ft:report.cmd_admin=Strumenti di amministrazione
+ft:report.cmd_reset=Elimina tutti i dati della segnalazione (solo amministratore)
+ft:report.anonymous=Anonimo
+ft:report.report_title=SEGNALA GIOCATORE
+ft:report.report_player_select=Seleziona il giocatore che desideri segnalare:
+ft:report.forgot_name_option=Non ricordo il nome
+ft:report.report_reason_hack=Utilizzo di software di hacking o cheating
+ft:report.report_reason_exploit=Sfruttamento di bug del gioco
+ft:report.report_reason_spam=Spam o linguaggio offensivo
+ft:report.report_reason_ads=Pubblicità
+ft:report.report_reason_impersonation=Uso di identità
+ft:report.report_reason_skin=Inappropriato skin
+ft:report.report_reason_other=Altro comportamento inappropriato
+ft:report.report_description_label=Descrivi il comportamento inappropriato:
+ft:report.report_description_placeholder=Abilita (Altro comportamento) durante la scrittura!
+
+ft:report.report_severity_label=Livello di gravità
+ft:report.report_submit=Invia segnalazione
+ft:report.forgot_title=SEGNALA GIOCATORE
+ft:report.forgot_desc_label=Descrivi il giocatore che vuoi segnalare:
+ft:report.forgot_desc_placeholder=Esempio: Skin, Capelli, Vestiti, Colore principale, ...
+ft:report.forgot_cape=Quel giocatore ha un mantello/accessorio per la schiena?
+
+ft:report.forgot_animated=Quel giocatore ha una skin animata?
+
+ft:report.forgot_location_label=Dove hai visto quel giocatore?
+
+ft:report.forgot_location_placeholder=Esempio: Lobby, Negozio, Partita, ...
+ft:report.admin_title=MENU AMMINISTRATORE
+ft:report.admin_kick=Espelli
+ft:report.admin_track=Tracciamento
+ft:report.admin_reports=Segnalazioni giocatori
+ft:report.admin_settings=Impostazioni
+ft:report.admin_betakill=BETAKILL
+ft:report.betakill_choose=Scegli giocatore
+ft:report.betakill_submit=Invia
+ft:report.kick_title=ESPULSI GIOCATORE
+ft:report.kick_select=Seleziona giocatore
+ft:report.kick_reason=Inserisci il motivo:
+ft:report.kick_reason_placeholder=Scrivi qui...
+ft:report.kick_no_players=§cNessun giocatore disponibile da espellere!
+
+ft:report.track_title=TRACCIA LETTORE
+ft:report.track_select=Seleziona giocatore
+ft:report.track_no_players=§cNessun giocatore disponibile da tracciare!
+
+ft:report.manage_title=GESTISCI SEGNALAZIONI
+ft:report.manage_body=Segnalazioni in sospeso di %1$s/%2$s
+ft:report.manage_body_2=§7Seleziona una segnalazione per visualizzarne i dettagli:
+ft:report.manage_view_all=VISUALIZZA TUTTE LE SEGNALAZIONI
+ft:report.manage_exit=ESCI
+ft:report.details_title=SEGNALAZIONE #%1$s
+ft:report.details_reporter=Segnalatore
+ft:report.details_reported=Giocatore segnalato
+ft:report.details_time=Ora
+ft:report.details_severity=Gravità
+ft:report.details_reasons=Motivi
+ft:report.details_description=Descrizione del giocatore
+ft:report.details_location=Visto a
+ft:report.details_cape=Ha un mantello
+ft:report.details_animated=Ha una skin animata
+ft:report.details_status=Stato
+ft:report.details_pending=In sospeso
+ft:report.details_resolved=Risolto
+ft:report.details_resolved_by=Risolto da
+ft:report.details_resolved_at=Risolto alle
+ft:report.details_action_resolve=RISOLVI
+ft:report.details_action_kick=CALCIA
+ft:report.details_action_delete=ELIMINA SEGNALAZIONE
+ft:report.details_back=INDIETRO
+ft:report.delete_confirm_title=ELIMINA SEGNALAZIONE #%1$s
+ft:report.delete_confirm_body=§cEliminare questa segnalazione?
+
+ft:report.delete_confirm_body_2=§r
+ft:report.delete_confirm_body_3=§fGiocatore segnalato: §e%1$s
+ft:report.delete_confirm_body_4=§fMotivi: §e%2$s
+ft:report.delete_confirm_body_5=§r
+ft:report.delete_confirm_body_6=§cQuesta operazione non può essere annullata!
+
+ft:report.delete_confirm_yes=SÌ, ELIMINA SEGNALAZIONE
+ft:report.delete_confirm_no=NO, TORNA INDIETRO
+ft:report.viewall_title=TUTTE LE SEGNALAZIONI
+ft:report.viewall_body=§eNumero totale di segnalazioni: %1$s
+ft:report.viewall_body_2=§7Seleziona per visualizzare:
+ft:report.viewall_pending=IN SOSPESO
+ft:report.viewall_resolved=RISOLTO
+ft:report.viewall_by_player=PER GIOCATORE
+ft:report.viewall_back=INDIETRO
+ft:report.playerlist_title=SEGNALAZIONI PER GIOCATORE
+ft:report.playerlist_body=§eTotale: %1$s giocatori
+ft:report.playerlist_body_2=§7Seleziona per visualizzare i dettagli:
+ft:report.playerlist_item=§7%1$s segnalazioni (%2$s (in sospeso)
+ft:report.timezone_title=IMPOSTAZIONI DEL FUSO ORARIO
+ft:report.timezone_body=§7Fuso orario corrente: §e%1$s
+ft:report.timezone_body_2=§7Offset: §bUTC%2$s
+ft:report.timezone_body_3=§r
+ft:report.timezone_body_4=§7Seleziona un'opzione qui sotto:
+ft:report.timezone_change=Cambia fuso orario
+ft:report.timezone_about=Informazioni
+ft:report.timezone_back=Indietro
+ft:report.timezone_change_title=CAMBIA FUSO ORARIO
+ft:report.timezone_select=§7Seleziona un fuso orario:
+ft:report.timezone_current=Corrente
+ft:report.timezone_about_title=INFORMAZIONI SUL FUSO ORARIO
+ft:report.timezone_about_body=§6Fuso orario Impostazioni
+ft:report.timezone_about_body_2=§r
+ft:report.timezone_about_body_3=§fFuso orario corrente: §e%1$s
+ft:report.timezone_about_body_4=§fOffset: §bUTC%2$s
+ft:report.timezone_about_body_5=§r
+ft:report.timezone_about_body_6=§7Gli orari dei report utilizzano questo fuso orario.
+
+ft:report.timezone_about_body_7=È possibile modificarlo nelle impostazioni.
+
+ft:report.admin_notification_title=§l§6[SISTEMA DI REPORT]§r §eNuovo report ricevuto!
+
+ft:report.admin_notification_header=§7Dettagli del report:
+ft:report.admin_notification_reporter=§7Reporter: §f%1$s
+ft:report.admin_notification_reported=§7Segnalato: §f%1$s
+ft:report.admin_notification_severity=§7Gravità: §c%1$s/10
+ft:report.admin_notification_time=§7Ora: §f%1$s
+ft:report.admin_notification_reasons=§7Motivi: §f%1$s
+ft:report.admin_notification_action=§aUtilizza §b/ft:admin§a per gestire le segnalazioni
+ft:report.msg_cooldown_seconds=§cAttendi %1$s secondi prima di segnalare di nuovo!
+
+ft:report.msg_cannot_report_self=§cNon puoi segnalare te stesso!
+
+ft:report.msg_select_reason=§cSeleziona almeno un motivo!
+
+ft:report.msg_enable_other=§cAbilita (Altro comportamento)!
+
+ft:report.msg_enter_description=§cInserisci una descrizione!
+
+ft:report.msg_describe_player=§cDescrivi il giocatore!
+
+ft:report.msg_enter_location=§cInserisci dove l'hai visto!
+
+ft:report.msg_report_submitted=§aSegnalazione per %1$s inviata
+
+ft:report.msg_anonymous_submitted=§aSegnalazione anonima inviata
+ft:report.msg_no_permission=§cNon hai l'autorizzazione!
+
+ft:report.msg_admin_tag_needed=§cÈ necessario il tag 'admin' per utilizzare questo comando!
+
+ft:report.msg_no_reports=§aNessuna segnalazione nel sistema!
+
+ft:report.msg_no_pending=§aNessuna segnalazione in sospeso!
+
+ft:report.msg_no_resolved=§aNessuna segnalazione risolta!
+
+ft:report.msg_marked_resolved=§aSegnalazione #%1$s contrassegnata come risolta!
+
+ft:report.msg_kicked_player=§aGiocatore %1$s espulso!
+
+ft:report.msg_cannot_kick=§cImpossibile espellere il giocatore %1$s!
+
+ft:report.msg_deleted_report=§aSegnalazione #%1$s eliminata!
+
+ft:report.msg_timezone_changed=§a✓ Fuso orario modificato in: §e%1$s

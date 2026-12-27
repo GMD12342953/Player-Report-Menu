@@ -1,0 +1,159 @@
+ft:report.welcome=§eTerima kasih telah menginstal §6Menu Laporan Pemain oleh GMD12342953, Huyfast!
+
+ft:report.cmd_report=Laporkan pemain
+ft:report.cmd_admin=Alat administrator
+ft:report.cmd_reset=Hapus semua data laporan (hanya admin)
+ft:report.anonymous=Anonim
+ft:report.report_title=LAPORKAN PEMAIN
+ft:report.report_player_select=Pilih pemain yang ingin Anda laporkan:
+ft:report.forgot_name_option=Saya tidak ingat namanya
+ft:report.report_reason_hack=Menggunakan perangkat lunak peretasan atau kecurangan
+ft:report.report_reason_exploit=Mengeksploitasi bug game
+ft:report.report_reason_spam=Spam atau bahasa yang menyinggung
+ft:report.report_reason_ads=Iklan
+ft:report.report_reason_impersonation=Peniruan identitas
+ft:report.report_reason_skin=Tidak pantas kulit
+ft:report.report_reason_other=Perilaku tidak pantas lainnya
+ft:report.report_description_label=Jelaskan perilaku tidak pantas:
+ft:report.report_description_placeholder=Aktifkan (Perilaku lainnya) saat menulis!
+
+ft:report.report_severity_label=Tingkat keparahan
+ft:report.report_submit=Kirim Laporan
+ft:report.forgot_title=LAPORKAN PEMAIN
+ft:report.forgot_desc_label=Jelaskan pemain yang ingin Anda laporkan:
+ft:report.forgot_desc_placeholder=Contoh: Kulit, Rambut, Pakaian, Warna utama, ...
+ft:report.forgot_cape=Apakah pemain tersebut memiliki jubah/aksesori punggung?
+
+ft:report.forgot_animated=Apakah pemain tersebut memiliki kulit animasi?
+
+ft:report.forgot_location_label=Di mana Anda melihat pemain tersebut?
+
+ft:report.forgot_location_placeholder=Contoh: Lobi, Toko, Permainan, ...
+ft:report.admin_title=MENU ADMINISTRATOR
+ft:report.admin_kick=Tendang
+ft:report.admin_track=Lacak
+ft:report.admin_reports=Laporan Pemain
+ft:report.admin_settings=Pengaturan
+ft:report.admin_betakill=BETAKILL
+ft:report.betakill_choose=Pilih Pemain
+ft:report.betakill_submit=Kirim
+ft:report.kick_title=Tendang Pemain
+ft:report.kick_select=Pilih pemain
+ft:report.kick_reason=Masukkan alasan:
+ft:report.kick_reason_placeholder=Ketik di sini...
+ft:report.kick_no_players=§cTidak ada pemain yang tersedia untuk ditendang!
+
+ft:report.track_title=PEMUTAR LAGU
+ft:report.track_select=Pilih pemutar
+ft:report.track_no_players=§cTidak ada pemutar yang tersedia untuk dilacak!
+
+ft:report.manage_title=KELOLA LAPORAN
+ft:report.manage_body=Laporan %1$s/%2$s tertunda
+ft:report.manage_body_2=§7Pilih laporan untuk melihat detailnya:
+ft:report.manage_view_all=LIHAT SEMUA LAPORAN
+ft:report.manage_exit=KELUAR
+ft:report.details_title=LAPORAN #%1$s
+ft:report.details_reporter=Pelapor
+ft:report.details_reported=Pemain yang Dilaporkan
+ft:report.details_time=Waktu
+ft:report.details_severity=Tingkat Keparahan
+ft:report.details_reasons=Alasan
+ft:report.details_description=Deskripsi Pemain
+ft:report.details_location=Terlihat di
+ft:report.details_cape=Memiliki jubah
+ft:report.details_animated=Memiliki skin animasi
+ft:report.details_status=Status
+ft:report.details_pending=Tertunda
+ft:report.details_resolved=Terselesaikan
+ft:report.details_resolved_by=Diselesaikan oleh
+ft:report.details_resolved_at=Diselesaikan pada
+ft:report.details_action_resolve=SELESAIKAN
+ft:report.details_action_kick=TENDANG
+ft:report.details_action_delete=HAPUS LAPORAN
+ft:report.details_back=KEMBALI
+ft:report.delete_confirm_title=HAPUS LAPORAN #%1$s
+ft:report.delete_confirm_body=§cHapus laporan ini?
+
+ft:report.delete_confirm_body_2=§r
+ft:report.delete_confirm_body_3=§fPemain yang Dilaporkan: §e%1$s
+ft:report.delete_confirm_body_4=§fAlasan: §e%2$s
+ft:report.delete_confirm_body_5=§r
+ft:report.delete_confirm_body_6=§cIni tidak dapat dibatalkan!
+
+ft:report.delete_confirm_yes=YA, HAPUS LAPORAN
+ft:report.delete_confirm_no=TIDAK, KEMBALI
+ft:report.viewall_title=SEMUA LAPORAN
+ft:report.viewall_body=§eTotal laporan: %1$s
+ft:report.viewall_body_2=§7Pilih untuk melihat:
+ft:report.viewall_pending=TERTUNDA
+ft:report.viewall_resolved=TERSELESAIKAN
+ft:report.viewall_by_player=BERDASARKAN PEMAIN
+ft:report.viewall_back=KEMBALI
+ft:report.playerlist_title=LAPORAN BERDASARKAN PEMAIN
+ft:report.playerlist_body=§eTotal: %1$s pemain
+ft:report.playerlist_body_2=§7Pilih untuk melihat detail:
+ft:report.playerlist_item=§7%1$s laporan (%2$s tertunda)
+ft:report.timezone_title=PENGATURAN ZONA WAKTU
+ft:report.timezone_body=§7Zona waktu saat ini: §e%1$s
+ft:report.timezone_body_2=§7Offset: §bUTC%2$s
+ft:report.timezone_body_3=§r
+ft:report.timezone_body_4=§7Pilih opsi di bawah ini:
+ft:report.timezone_change=Ubah Zona Waktu
+ft:report.timezone_about=Tentang
+ft:report.timezone_back=Kembali
+ft:report.timezone_change_title=UBAH ZONA WAKTU
+ft:report.timezone_select=§7Pilih zona waktu:
+ft:report.timezone_current=Saat Ini
+ft:report.timezone_about_title=TENTANG ZONA WAKTU
+ft:report.timezone_about_body=§6Pengaturan Zona Waktu
+ft:report.timezone_about_body_2=§r
+ft:report.timezone_about_body_3=§fZona waktu saat ini: §e%1$s
+ft:report.timezone_about_body_4=§fOffset: §bUTC%2$s
+ft:report.timezone_about_body_5=§r
+ft:report.timezone_about_body_6=§7Waktu laporan menggunakan zona waktu ini.
+ft:report.timezone_about_body_7=Anda dapat mengubahnya di pengaturan.
+
+ft:report.admin_notification_title=§l§6[SISTEM LAPORAN]§r §eLaporan baru diterima!
+
+ft:report.admin_notification_header=§7Detail Laporan:
+ft:report.admin_notification_reporter=§7Pelapor: §f%1$s
+ft:report.admin_notification_reported=§7Dilaporkan: §f%1$s
+ft:report.admin_notification_severity=§7Tingkat Keparahan: §c%1$s/10
+ft:report.admin_notification_time=§7Waktu: §f%1$s
+ft:report.admin_notification_reasons=§7Alasan: §f%1$s
+ft:report.admin_notification_action=§aGunakan §b/ft:admin§a untuk mengelola laporan
+ft:report.msg_cooldown_seconds=§cHarap tunggu %1$s detik sebelum melaporkan lagi!
+
+ft:report.msg_cannot_report_self=§cAnda tidak dapat melaporkan diri sendiri!
+
+ft:report.msg_select_reason=§cSilakan pilih setidaknya satu alasan!
+
+ft:report.msg_enable_other=§cSilakan aktifkan (Perilaku lain)!
+
+ft:report.msg_enter_description=§cSilakan masukkan deskripsi!
+
+ft:report.msg_describe_player=§cSilakan jelaskan pemainnya!
+
+ft:report.msg_enter_location=§cSilakan masukkan di mana Anda melihat mereka!
+
+ft:report.msg_report_submitted=§aLaporan untuk %1$s telah dikirim
+ft:report.msg_anonymous_submitted=§aLaporan anonim telah dikirim
+ft:report.msg_no_permission=§cAnda tidak memiliki izin!
+
+ft:report.msg_admin_tag_needed=§cAnda memerlukan tag 'admin' untuk menggunakan perintah ini!
+
+ft:report.msg_no_reports=§aTidak ada laporan dalam sistem!
+
+ft:report.msg_no_pending=§aTidak ada laporan yang tertunda!
+
+ft:report.msg_no_resolved=§aTidak ada laporan yang terselesaikan!
+
+ft:report.msg_marked_resolved=§aLaporan #%1$s ditandai sebagai terselesaikan!
+
+ft:report.msg_kicked_player=§aPemain %1$s dikeluarkan!
+
+ft:report.msg_cannot_kick=§cTidak dapat mengeluarkan pemain %1$s!
+
+ft:report.msg_deleted_report=§aLaporan #%1$s dihapus!
+
+ft:report.msg_timezone_changed=§a✓ Zona waktu diubah menjadi: §e%1$s

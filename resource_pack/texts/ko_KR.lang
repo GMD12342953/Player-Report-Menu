@@ -1,0 +1,161 @@
+ft:report.welcome=§eGMD12342953님이 제작한 §6Player Report Menu를 설치해 주셔서 감사합니다, Huyfast님!
+
+ft:report.cmd_report=플레이어 신고
+ft:report.cmd_admin=관리자 도구
+ft:report.cmd_reset=모든 신고 데이터 삭제(관리자 전용)
+ft:report.anonymous=익명 신고
+ft:report.report_title=플레이어 신고
+ft:report.report_player_select=신고할 플레이어를 선택하세요:
+ft:report.forgot_name_option=이름을 기억하지 못합니다
+ft:report.report_reason_hack=핵 소프트웨어 사용 또는 부정 행위
+ft:report.report_reason_exploit=게임 버그 악용
+ft:report.report_reason_spam=스팸 또는 욕설
+ft:report.report_reason_ads=광고
+ft:report.report_reason_impersonation=사칭
+ft:report.report_reason_skin=부적절한 스킨 피부
+ft:report.report_reason_other=기타 부적절한 행동
+ft:report.report_description_label=부적절한 행동을 설명하세요:
+ft:report.report_description_placeholder=작성 시 (기타 행동)을 활성화하세요!
+
+ft:report.report_severity_label=심각도 수준
+ft:report.report_submit=신고 제출
+ft:report.forgot_title=플레이어 신고
+ft:report.forgot_desc_label=신고할 플레이어를 설명하세요:
+ft:report.forgot_desc_placeholder=예: 피부, 머리카락, 옷, 주요 색상 등
+ft:report.forgot_cape=해당 플레이어가 망토/등 장식을 착용하고 있습니까?
+
+ft:report.forgot_animated=해당 플레이어가 애니메이션 스킨을 사용하고 있습니까?
+
+ft:report.forgot_location_label=해당 플레이어를 어디에서 보셨습니까?
+
+ft:report.forgot_location_placeholder=예: 로비, 상점, 게임 등
+ft:report.admin_title=관리자 메뉴
+ft:report.admin_kick=강제 퇴출
+ft:report.admin_track=신고 내역 추적
+ft:report.admin_reports=플레이어 신고
+ft:report.admin_settings=설정
+ft:report.admin_betakill=베타킬
+ft:report.betakill_choose=플레이어 선택
+ft:report.betakill_submit=제출
+ft:report.kick_title=플레이어 강퇴
+ft:report.kick_select=플레이어 선택
+ft:report.kick_reason=강제 퇴출 사유 입력:
+ft:report.kick_reason_placeholder=여기에 입력하세요...
+ft:report.kick_no_players=강제 퇴출할 플레이어가 없습니다!
+
+ft:report.track_title=트랙 플레이어
+ft:report.track_select=플레이어 선택
+ft:report.track_no_players=§c추적할 수 있는 플레이어가 없습니다!
+
+ft:report.manage_title=보고서 관리
+ft:report.manage_body=%1$s/%2$s개의 보고서가 대기 중입니다.
+ft:report.manage_body_2=§7세부 정보를 보려면 보고서를 선택하세요.
+ft:report.manage_view_all=모든 보고서 보기
+ft:report.manage_exit=종료
+ft:report.details_title=보고서 #%1$s
+ft:report.details_reporter=제보자
+ft:report.details_reported=제보된 선수
+ft:report.details_time=시간
+ft:report.details_severity=심각도
+ft:report.details_reasons=이유
+ft:report.details_description=선수 설명
+ft:report.details_location=목격 위치
+ft:report.details_cape=보유 망토
+ft:report.details_animated=애니메이션 스킨이 있습니다
+ft:report.details_status=상태
+ft:report.details_pending=대기 중
+ft:report.details_resolved=해결됨
+ft:report.details_resolved_by=해결자
+ft:report.details_resolved_at=해결 시간
+ft:report.details_action_resolve=해결
+ft:report.details_action_kick=강제 퇴출
+ft:report.details_action_delete=신고 삭제
+ft:report.details_back=뒤로
+ft:report.delete_confirm_title=신고 삭제 #%1$s
+ft:report.delete_confirm_body=§c이 신고를 삭제하시겠습니까?
+
+ft:report.delete_confirm_body_2=§r
+ft:report.delete_confirm_body_3=§f신고된 플레이어: §e%1$s
+ft:report.delete_confirm_body_4=§f이유: §e%2$s
+ft:report.delete_confirm_body_5=§r
+ft:report.delete_confirm_body_6=§c이 작업은 취소할 수 없습니다!
+
+ft:report.delete_confirm_yes=예, 신고 삭제
+ft:report.delete_confirm_no=아니요, 뒤로 가기
+ft:report.viewall_title=모든 신고 보기
+ft:report.viewall_body=§e총 신고 건수: %1$s
+ft:report.viewall_body_2=§7볼 항목을 선택하세요:
+ft:report.viewall_pending=대기 중
+ft:report.viewall_resolved=해결됨
+ft:report.viewall_by_player=플레이어별 신고 보기
+ft:report.viewall_back=뒤로 가기
+ft:report.playerlist_title=플레이어별 신고 보기
+ft:report.playerlist_body=§e총 플레이어 수: %1$s
+ft:report.playerlist_body_2=§7세부 정보를 보려면 선택하세요:
+ft:report.playerlist_item=§7%1$s건의 신고 (%2$s) (대기 중)
+ft:report.timezone_title=시간대 설정
+ft:report.timezone_body=§7현재 시간대: §e%1$s
+ft:report.timezone_body_2=§7오프셋: §bUTC%2$s
+ft:report.timezone_body_3=§r
+ft:report.timezone_body_4=§7아래 옵션 중 하나를 선택하세요:
+ft:report.timezone_change=시간대 변경
+ft:report.timezone_about=정보
+ft:report.timezone_back=뒤로
+ft:report.timezone_change_title=시간대 변경
+ft:report.timezone_select=§7시간대를 선택하세요:
+ft:report.timezone_current=현재
+ft:report.timezone_about_title=시간대 정보
+ft:report.timezone_about_body=§6시간대 설정
+ft:report.timezone_about_body_2=§r
+ft:report.timezone_about_body_3=§f현재 시간대: §e%1$s
+ft:report.timezone_about_body_4=§f오프셋: §bUTC%2$s
+ft:report.timezone_about_body_5=§r
+ft:report.timezone_about_body_6=§7보고서 작성 시 이 시간대를 사용합니다.
+
+ft:report.timezone_about_body_7=설정에서 변경할 수 있습니다.
+
+ft:report.admin_notification_title=§l§6[보고서 시스템]§r §e새 보고서가 접수되었습니다!
+
+ft:report.admin_notification_header=§7보고서 세부 정보:
+ft:report.admin_notification_reporter=§7보고서 작성자: §f%1$s
+ft:report.admin_notification_reported=§7신고됨: §f%1$s
+ft:report.admin_notification_severity=§7심각도: §c%1$s/10
+ft:report.admin_notification_time=§7시간: §f%1$s
+ft:report.admin_notification_reasons=§7이유: §f%1$s
+ft:report.admin_notification_action=§a§b/ft:admin§a을 사용하여 신고를 관리하세요.
+ft:report.msg_cooldown_seconds=§c다시 신고하기 전에 %1$s초 동안 기다려 주세요!
+
+ft:report.msg_cannot_report_self=§c본인을 신고할 수 없습니다!
+
+ft:report.msg_select_reason=§c최소한 하나의 이유를 선택하세요!
+
+ft:report.msg_enable_other=§c(기타 동작)을 활성화하세요!
+
+ft:report.msg_enter_description=§c설명을 입력하세요!
+
+ft:report.msg_describe_player=§c플레이어에 대한 설명을 입력하세요!
+
+ft:report.msg_enter_location=§c목격한 위치를 입력하세요!
+
+ft:report.msg_report_submitted=§a%1$s 님에 대한 신고가 제출되었습니다.
+ft:report.msg_anonymous_submitted=§a익명 신고가 제출되었습니다.
+
+ft:report.msg_no_permission=§c권한이 없습니다!
+
+ft:report.msg_admin_tag_needed=§c이 명령어를 사용하려면 'admin' 태그가 필요합니다!
+
+ft:report.msg_no_reports=§a시스템에 신고가 없습니다!
+
+ft:report.msg_no_pending=§a처리 중인 신고가 없습니다!
+
+ft:report.msg_no_resolved=§a해결된 신고가 없습니다!
+
+ft:report.msg_marked_resolved=§a신고 #%1$s를 해결됨으로 표시했습니다!
+
+ft:report.msg_kicked_player=§a플레이어 %1$s를 강퇴했습니다!
+
+ft:report.msg_cannot_kick=§c플레이어 %1$s를 강퇴할 수 없습니다!
+
+ft:report.msg_deleted_report=§a신고 #%1$s를 삭제했습니다!
+
+ft:report.msg_timezone_changed=§a✓ 시간대가 §e%1$s로 변경되었습니다.

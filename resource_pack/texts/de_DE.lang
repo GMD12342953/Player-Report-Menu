@@ -1,0 +1,160 @@
+ft:report.welcome=§eVielen Dank für die Installation des §6Player Report Menu von GMD12342953, Huyfast!
+
+Vielen Dank für die Installation des §6Player Report Menu von GMD12342953, Huyfast! ft:report.cmd_report=Spieler melden
+ft:report.cmd_admin=Administrator-Tools
+ft:report.cmd_reset=Alle Berichtsdaten löschen (nur für Administratoren)
+ft:report.anonymous=Anonym
+ft:report.report_title=SPIELER MELDEN
+ft:report.report_player_select=Wähle den Spieler aus, den du melden möchtest:
+ft:report.forgot_name_option=Ich erinnere mich nicht an den Namen
+ft:report.report_reason_hack=Verwendung von Hack-Software oder Cheating
+ft:report.report_reason_exploit=Ausnutzen von Spielfehlern
+ft:report.report_reason_spam=Spamming oder beleidigende Sprache
+ft:report.report_reason_ads=Werbung
+ft:report.report_reason_impersonation=Identitätsdiebstahl
+ft:report.report_reason_skin=Unangemessen Haut
+ft:report.report_reason_other=Sonstiges unangemessenes Verhalten
+ft:report.report_description_label=Beschreibe unangemessenes Verhalten:
+ft:report.report_description_placeholder=Aktiviere (Sonstiges Verhalten) beim Schreiben!
+
+ft:report.report_severity_label=Schweregrad
+ft:report.report_submit=Bericht absenden
+ft:report.forgot_title=SPIELER MELDEN
+ft:report.forgot_desc_label=Beschreibe den Spieler, den du melden möchtest:
+ft:report.forgot_desc_placeholder=Beispiel: Haut, Haare, Kleidung, Hauptfarbe, ...
+ft:report.forgot_cape=Trägt dieser Spieler einen Umhang/Rückenaccessoire?
+
+ft:report.forgot_animated=Trägt dieser Spieler einen animierten Skin?
+
+ft:report.forgot_location_label=Wo hast du diesen Spieler gesehen?
+
+ft:report.forgot_location_placeholder=Beispiel: Lobby, Shop, Spiel, ...
+ft:report.admin_title=ADMINISTRATORMENÜ
+ft:report.admin_kick=Kicken
+ft:report.admin_track=Tracken
+ft:report.admin_reports=Spielerberichte
+ft:report.admin_settings=Einstellungen
+ft:report.admin_betakill=BETAKILL
+ft:report.betakill_choose=Spieler auswählen
+ft:report.betakill_submit=Absenden
+ft:report.kick_title=SPIELER KICKEN
+ft:report.kick_select=Spieler auswählen
+ft:report.kick_reason=Grund eingeben:
+ft:report.kick_reason_placeholder=Hier eingeben...
+ft:report.kick_no_players=Keine Spieler zum Kicken verfügbar!
+
+ft:report.track_title=SPIELER VERFOLGEN
+ft:report.track_select=Spieler auswählen
+ft:report.track_no_players=§cKeine Spieler zum Verfolgen verfügbar!
+
+ft:report.manage_title=BERICHTE VERWALTEN
+ft:report.manage_body=%1$s/%2$s Berichte ausstehend
+ft:report.manage_body_2=§7 Wählen Sie einen Bericht aus, um Details anzuzeigen:
+ft:report.manage_view_all=ALLE BERICHTE ANZEIGEN
+ft:report.manage_exit=BEENDEN
+ft:report.details_title=BERICHT Nr. %1$s
+ft:report.details_reporter=Melder
+ft:report.details_reported=Gemeldeter Spieler
+ft:report.details_time=Zeitpunkt
+ft:report.details_severity=Schweregrad
+ft:report.details_reasons=Gründe
+ft:report.details_description=Spielerbeschreibung
+ft:report.details_location=Gesehen in
+ft:report.details_cape=Trägt einen Umhang
+ft:report.details_animated=Hat einen animierten skin
+ft:report.details_status=Status
+ft:report.details_pending=Ausstehend
+ft:report.details_resolved=Erledigt
+ft:report.details_resolved_by=Erledigt von
+ft:report.details_resolved_at=Erledigt am
+ft:report.details_action_resolve=ERLEGEN
+ft:report.details_action_kick=ENTFERNEN
+ft:report.details_action_delete=MELDEN
+ft:report.details_back=ZURÜCK
+ft:report.delete_confirm_title=MELDEN #%1$s LÖSCHEN
+ft:report.delete_confirm_body=§cDiesen Bericht löschen?
+
+ft:report.delete_confirm_body_2=§r
+ft:report.delete_confirm_body_3=§fGemeldeter Spieler: §e%1$s
+ft:report.delete_confirm_body_4=§fGründe: §e%2$s
+ft:report.delete_confirm_body_5=§r
+ft:report.delete_confirm_body_6=§cDies kann nicht rückgängig gemacht werden!
+
+ft:report.delete_confirm_yes=JA, BERICHT LÖSCHEN
+ft:report.delete_confirm_no=NEIN, ZURÜCK
+ft:report.viewall_title=ALLE BERICHTE
+ft:report.viewall_body=§eGesamtanzahl der Berichte: %1$s
+ft:report.viewall_body_2=§7Zum Anzeigen auswählen:
+ft:report.viewall_pending=AUSSTEHEND
+ft:report.viewall_resolved=ERLEDIGT
+ft:report.viewall_by_player=NACH SPIELER
+ft:report.viewall_back=ZURÜCK
+ft:report.playerlist_title=BERICHTE NACH SPIELER
+ft:report.playerlist_body=§eGesamt: %1$s Spieler
+ft:report.playerlist_body_2=§7Zum Anzeigen von Details auswählen:
+ft:report.playerlist_item=§7%1$s Berichte (%2$s (Ausstehend)
+ft:report.timezone_title=ZEITZONENEINSTELLUNGEN
+ft:report.timezone_body=§7Aktuelle Zeitzone: §e%1$s
+ft:report.timezone_body_2=§7Offset: §bUTC%2$s
+ft:report.timezone_body_3=§r
+ft:report.timezone_body_4=§7Wählen Sie eine Option aus:
+ft:report.timezone_change=Zeitzone ändern
+ft:report.timezone_about=Über
+ft:report.timezone_back=Zurück
+ft:report.timezone_change_title=ZEITZONE ÄNDERN
+ft:report.timezone_select=§7Wählen Sie eine Zeitzone:
+ft:report.timezone_current=Aktuell
+ft:report.timezone_about_title=ÜBER ZEITZONEN
+ft:report.timezone_about_body=§6Zeitzone Einstellungen
+ft:report.timezone_about_body_2=§r
+ft:report.timezone_about_body_3=§fAktuelle Zeitzone: §e%1$s
+ft:report.timezone_about_body_4=§fOffset: §bUTC%2$s
+ft:report.timezone_about_body_5=§r
+ft:report.timezone_about_body_6=§7Berichtszeiten verwenden diese Zeitzone.
+
+ft:report.timezone_about_body_7=Sie können dies in den Einstellungen ändern.
+
+ft:report.admin_notification_title=§l§6[BERICHTSSYSTEM]§r §eNeuer Bericht empfangen!
+
+ft:report.admin_notification_header=§7Berichtsdetails:
+ft:report.admin_notification_reporter=§7Melder: §f%1$s
+ft:report.admin_notification_reported=§7Gemeldet: §f%1$s
+ft:report.admin_notification_severity=§7Schweregrad: §c%1$s/10
+ft:report.admin_notification_time=§7Zeit: §f%1$s
+ft:report.admin_notification_reasons=§7Gründe: §f%1$s
+ft:report.admin_notification_action=§aVerwenden Sie §b/ft:admin§a, um Meldungen zu verwalten
+ft:report.msg_cooldown_seconds=§cBitte warten Sie %1$s Sekunden, bevor Sie erneut eine Meldung abgeben!
+
+ft:report.msg_cannot_report_self=§cSie können sich nicht selbst melden!
+
+ft:report.msg_select_reason=§cBitte wählen Sie mindestens einen Grund aus!
+
+ft:report.msg_enable_other=§cBitte aktivieren Sie die Option „Anderes Verhalten“!
+
+ft:report.msg_enter_description=§cBitte geben Sie eine Beschreibung ein!
+
+ft:report.msg_describe_player=§cBitte beschreiben Sie den Spieler!
+
+ft:report.msg_enter_location=§cBitte geben Sie an, wo Sie ihn gesehen haben!
+
+ft:report.msg_report_submitted=§aBericht für %1$s eingereicht
+ft:report.msg_anonymous_submitted=§aAnonymer Bericht eingereicht
+ft:report.msg_no_permission=§cSie haben keine Berechtigung!
+
+ft:report.msg_admin_tag_needed=§cSie benötigen die Administratorrechte, um diesen Befehl zu verwenden!
+
+ft:report.msg_no_reports=§aKeine Meldungen im System!
+
+ft:report.msg_no_pending=§aKeine ausstehenden Meldungen!
+
+ft:report.msg_no_resolved=§aKeine abgeschlossenen Meldungen!
+
+ft:report.msg_marked_resolved=§aMeldung Nr. %1$s als abgeschlossen markiert!
+
+ft:report.msg_kicked_player=§aSpieler %1$s wurde aus dem Team entfernt!
+
+ft:report.msg_cannot_kick=§cSpieler %1$s konnte nicht aus dem Team entfernt werden!
+
+ft:report.msg_deleted_report=§aMeldung Nr. %1$s wurde gelöscht!
+
+ft:report.msg_timezone_changed=§a✓ Zeitzone geändert auf: §e%1$s

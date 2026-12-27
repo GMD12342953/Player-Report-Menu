@@ -1,0 +1,160 @@
+ft:report.welcome=§eGMD12342953、Huyfastによる§6プレイヤーレポートメニューをインストールしていただきありがとうございます！
+
+ft:report.cmd_report=プレイヤーを報告する
+ft:report.cmd_admin=管理者ツール
+ft:report.cmd_reset=すべてのレポートデータを削除（管理者のみ）
+ft:report.anonymous=匿名
+ft:report.report_title=プレイヤーを報告する
+ft:report.report_player_select=報告するプレイヤーを選択してください：
+ft:report.forgot_name_option=名前を覚えていない場合
+ft:report.report_reason_hack=ハッキングソフトウェアの使用またはチート行為
+ft:report.report_reason_exploit=ゲームのバグの悪用
+ft:report.report_reason_spam=スパム行為または攻撃的な行為言語
+ft:report.report_reason_ads=広告
+ft:report.report_reason_impersonation=なりすまし
+ft:report.report_reason_skin=不適切なスキン
+ft:report.report_reason_other=その​​他の不適切な動作
+ft:report.report_description_label=不適切な動作の説明:
+ft:report.report_description_placeholder=書き込み時に（その他の動作）を有効にしてください！
+
+ft:report.report_severity_label=報告の深刻度レベル
+ft:report.report_submit=報告を送信
+ft:report.forgot_title=プレイヤーを報告
+ft:report.forgot_desc_label=報告したいプレイヤーについて説明してください。
+ft:report.forgot_desc_placeholder=例：スキン、髪型、服装、メインカラーなど
+ft:report.forgot_cape=そのプレイヤーはマントや背中のアクセサリーを着用していますか？
+
+ft:report.forgot_animated=そのプレイヤーはアニメーションスキンを使用していますか？
+
+ft:report.forgot_location_label=そのプレイヤーをどこで見かけましたか？
+
+ft:report.forgot_location_placeholder=例: ロビー、ショップ、ゲーム、...
+ft:report.admin_title=管理者メニュー
+ft:report.admin_kick=キック
+ft:report.admin_track=追跡
+ft:report.admin_reports=プレイヤーレポート
+ft:report.admin_settings=設定
+ft:report.admin_betakill=ベータキル
+ft:report.betakill_choose=プレイヤーを選択
+ft:report.betakill_submit=送信
+ft:report.kick_title=プレイヤーをキック
+ft:report.kick_select=プレイヤーを選択
+ft:report.kick_reason=理由を入力:
+ft:report.kick_reason_placeholder=ここに入力...
+ft:report.kick_no_players=§cキックできるプレイヤーがいません！
+
+ft:report.track_title=プレーヤーを追跡
+ft:report.track_select=プレーヤーを選択
+ft:report.track_no_players=§c追跡可能なプレーヤーがありません！
+
+ft:report.manage_title=レポートの管理
+ft:report.manage_body=%1$s/%2$s件のレポートが保留中です
+ft:report.manage_body_2=§7詳細を表示するにはレポートを選択してください:
+ft:report.manage_view_all=すべてのレポートを表示
+ft:report.manage_exit=終了
+ft:report.details_title=レポート番号%1$s
+ft:report.details_reporter=報告者
+ft:report.details_reported=報告されたプレイヤー
+ft:report.details_time=時間
+ft:report.details_severity=重要度
+ft:report.details_reasons=理由
+ft:report.details_description=プレイヤーの説明
+ft:report.details_location=目撃場所
+ft:report.details_cape=ケープを所持ケープ
+ft:report.details_animated=アニメーションスキンがあります
+ft:report.details_status=ステータス
+ft:report.details_pending=保留中
+ft:report.details_resolved=解決済み
+ft:report.details_resolved_by=解決者
+ft:report.details_resolved_at=解決日時
+ft:report.details_action_resolve=解決
+ft:report.details_action_kick=キック
+ft:report.details_action_delete=レポートを削除
+ft:report.details_back=戻る
+ft:report.delete_confirm_title=レポート#%1$sを削除
+ft:report.delete_confirm_body=§cこのレポートを削除しますか？
+
+ft:report.delete_confirm_body_2=§r
+ft:report.delete_confirm_body_3=§f通報されたプレイヤー: §e%1$s
+ft:report.delete_confirm_body_4=§f理由: §e%2$s
+ft:report.delete_confirm_body_5=§r
+ft:report.delete_confirm_body_6=§cこの操作は取り消しできません！
+
+ft:report.delete_confirm_yes=はい、レポートを削除します
+ft:report.delete_confirm_no=いいえ、戻る
+ft:report.viewall_title=すべてのレポート
+ft:report.viewall_body=§eレポート総数: %1$s
+ft:report.viewall_body_2=§7表示する項目を選択してください:
+ft:report.viewall_pending=保留中
+ft:report.viewall_resolved=解決済み
+ft:report.viewall_by_player=プレイヤー別
+ft:report.viewall_back=戻る
+ft:report.playerlist_title=プレイヤー別レポート
+ft:report.playerlist_body=§e合計: %1$s人のプレイヤー
+ft:report.playerlist_body_2=§7詳細を表示する項目を選択してください:
+ft:report.playerlist_item=§7%1$s件のレポート(%2$s 保留中)
+ft:report.timezone_title=タイムゾーン設定
+ft:report.timezone_body=§7現在のタイムゾーン: §e%1$s
+ft:report.timezone_body_2=§7オフセット: §bUTC%2$s
+ft:report.timezone_body_3=§r
+ft:report.timezone_body_4=§7以下のオプションを選択してください:
+ft:report.timezone_change=タイムゾーンの変更
+ft:report.timezone_about=概要
+ft:report.timezone_back=戻る
+ft:report.timezone_change_title=タイムゾーンの変更
+ft:report.timezone_select=§7タイムゾーンを選択してください:
+ft:report.timezone_current=現在
+ft:report.timezone_about_title=タイムゾーンについて
+ft:report.timezone_about_body=§6タイムゾーン設定
+ft:report.timezone_about_body_2=§r
+ft:report.timezone_about_body_3=§f現在のタイムゾーン: §e%1$s
+ft:report.timezone_about_body_4=§fオフセット: §bUTC%2$s
+ft:report.timezone_about_body_5=§r
+ft:report.timezone_about_body_6=§7レポート時刻はこのタイムゾーンを使用します。
+
+ft:report.timezone_about_body_7=設定で変更できます。
+
+ft:report.admin_notification_title=§l§6[レポートシステム]§r §e新しいレポートを受信しました！
+
+ft:report.admin_notification_header=§7レポートの詳細:
+ft:report.admin_notification_reporter=§7報告者: §f%1$s
+ft:report.admin_notification_reported=§7報告済み: §f%1$s
+ft:report.admin_notification_severity=§7重要度: §c%1$s/10
+ft:report.admin_notification_time=§7時間: §f%1$s
+ft:report.admin_notification_reasons=§7理由: §f%1$s
+ft:report.admin_notification_action=§a報告の管理には§b/ft:admin§aを使用してください
+ft:report.msg_cooldown_seconds=§c再度報告する前に%1$s秒お待ちください！
+
+ft:report.msg_cannot_report_self=§cご自身を報告することはできません！
+
+ft:report.msg_select_reason=§c理由を少なくとも1つ選択してください！
+
+ft:report.msg_enable_other=§c（その他の動作）を有効にしてください！
+
+ft:report.msg_enter_description=§c説明を入力してください！
+
+ft:report.msg_describe_player=§cプレイヤーについて説明してください！
+
+ft:report.msg_enter_location=§c目撃場所を入力してください！
+
+ft:report.msg_report_submitted=§a%1$s の報告が送信されました
+ft:report.msg_anonymous_submitted=§a匿名報告が送信されました
+ft:report.msg_no_permission=§c権限がありません！
+
+ft:report.msg_admin_tag_needed=§cこのコマンドを使用するには「admin」タグが必要です！
+
+ft:report.msg_no_reports=§aシステムに報告はありません！
+
+ft:report.msg_no_pending=§a保留中の報告はありません！
+
+ft:report.msg_no_resolved=§a解決済みのレポートはありません！
+
+ft:report.msg_marked_resolved=§aレポート#%1$sを解決済みとしてマークしました！
+
+ft:report.msg_kicked_player=§aプレイヤー%1$sをキックしました！
+
+ft:report.msg_cannot_kick=§cプレイヤー%1$sをキックできませんでした！
+
+ft:report.msg_deleted_report=§aレポート#%1$sを削除しました！
+
+ft:report.msg_timezone_changed=§a✓タイムゾーンが§e%1$sに変更されました

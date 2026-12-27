@@ -1,0 +1,158 @@
+ft:report.welcome=§eGMD12342953 tarafından geliştirilen §6Player Report Menu'yu yüklediğiniz için teşekkürler, Huyfast!
+
+ft:report.cmd_report=Oyuncuyu raporla
+ft:report.cmd_admin=Yönetici araçları
+ft:report.cmd_reset=Tüm rapor verilerini sil (yalnızca yöneticiler için)
+ft:report.anonymous=Anonim
+ft:report.report_title=OYUNCUYU RAPORLA
+ft:report.report_player_select=Raporlamak istediğiniz oyuncuyu seçin:
+ft:report.forgot_name_option=Adını hatırlamıyorum
+ft:report.report_reason_hack=Hile yazılımı kullanma veya hile yapma
+ft:report.report_reason_exploit=Oyun hatalarını istismar etme
+ft:report.report_reason_spam=Spam veya saldırganlık dil
+ft:report.report_reason_ads=Reklam
+ft:report.report_reason_impersonation=Kimlik Taklidi
+ft:report.report_reason_skin=Uygunsuz görünüm
+ft:report.report_reason_other=Diğer uygunsuz davranışlar
+ft:report.report_description_label=Uygunsuz davranışı açıklayın:
+ft:report.report_description_placeholder=Yazarken (Diğer davranış) özelliğini etkinleştirin!
+
+ft:report.report_severity_label=Ciddiyet seviyesi
+ft:report.report_submit=Raporu Gönder
+ft:report.forgot_title=OYUNCUYU RAPOR ET
+ft:report.forgot_desc_label=Rapor etmek istediğiniz oyuncuyu açıklayın:
+ft:report.forgot_desc_placeholder=Örnek: Ten rengi, Saç, Kıyafet, Ana renk, ...
+ft:report.forgot_cape=Oyuncunun pelerini/sırt aksesuarı var mı?
+
+ft:report.forgot_animated=Oyuncunun animasyonlu bir ten rengi var mı?
+
+ft:report.forgot_location_label=Oyuncuyu nerede gördünüz?
+
+ft:report.forgot_location_placeholder=Örnek: Lobi, Mağaza, Oyun, ...
+ft:report.admin_title=YÖNETİCİ MENÜSÜ
+ft:report.admin_kick=Oyuncu At
+ft:report.admin_track=Takip Et
+ft:report.admin_reports=Oyuncu Raporları
+ft:report.admin_settings=Ayarlar
+ft:report.admin_betakill=BETAKILL
+ft:report.betakill_choose=Oyuncu Seç
+ft:report.betakill_submit=Gönder
+ft:report.kick_title=OYUNCU AT
+ft:report.kick_select=Oyuncu Seç
+ft:report.kick_reason=Sebep Girin:
+ft:report.kick_reason_placeholder=Buraya yazın...
+ft:report.kick_no_players=Oyuncu atılacak oyuncu yok!
+
+ft:report.track_title=OYNATICIYI TAKİP ET
+ft:report.track_select=Oynatıcı seçin
+ft:report.track_no_players=§cTakip edilecek oyuncu yok!
+
+ft:report.manage_title=RAPORLARI YÖNET
+ft:report.manage_body=%1$s/%2$s bekleyen rapor
+ft:report.manage_body_2=§7Ayrıntıları görüntülemek için bir rapor seçin:
+ft:report.manage_view_all=TÜM RAPORLARI GÖRÜNTÜLE
+ft:report.manage_exit=ÇIKIŞ
+ft:report.details_title=RAPOR #%1$s
+ft:report.details_reporter=Rapor Eden
+ft:report.details_reported=Rapor Edilen Oyuncu
+ft:report.details_time=Zaman
+ft:report.details_severity=Ciddiyet
+ft:report.details_reasons=Sebepler
+ft:report.details_description=Oyuncu açıklaması
+ft:report.details_location=Görüldüğü yer
+ft:report.details_cape=Sahip olduğu pelerin
+ft:report.details_animated=Hareketli bir görünüme sahip
+ft:report.details_status=Durum
+ft:report.details_pending=Beklemede
+ft:report.details_resolved=Çözüldü
+ft:report.details_resolved_by=Çözümleyen
+ft:report.details_resolved_at=Çözüm tarihi
+ft:report.details_action_resolve=ÇÖZ
+ft:report.details_action_kick=ÇIKAR
+ft:report.details_action_delete=RAPORU SİL
+ft:report.details_back=GERİ DÖN
+ft:report.details_confirm_title=RAPORU SİL #%1$s
+ft:report.delete_confirm_body=§cBu raporu silmek istiyor musunuz?
+
+ft:report.delete_confirm_body_2=§r
+ft:report.delete_confirm_body_3=§fBildirilen Oyuncu: §e%1$s
+ft:report.delete_confirm_body_4=§fSebepler: §e%2$s
+ft:report.delete_confirm_body_5=§r
+ft:report.delete_confirm_body_6=§cBu işlem geri alınamaz!
+
+ft:report.delete_confirm_yes=EVET, RAPORU SİL
+ft:report.delete_confirm_no=HAYIR, GERİ DÖN
+ft:report.viewall_title=TÜM RAPORLAR
+ft:report.viewall_body=§eToplam rapor sayısı: %1$s
+ft:report.viewall_body_2=§7Görüntülemek için seçin:
+ft:report.viewall_pending=BEKLEMEDE
+ft:report.viewall_resolved=ÇÖZÜLDÜ
+ft:report.viewall_by_player=OYUNCUYA GÖRE
+ft:report.viewall_back=GERİ
+ft:report.playerlist_title=OYUNCUYA GÖRE RAPORLAR
+ft:report.playerlist_body=§eToplam: %1$s oyuncu
+ft:report.playerlist_body_2=§7Görüntülemek için seçin Ayrıntılar:
+ft:report.playerlist_item=§7%1$s rapor (%2$s beklemede)
+ft:report.timezone_title=SAAT DİLİMİ AYARLARI
+ft:report.timezone_body=§7Geçerli saat dilimi: §e%1$s
+ft:report.timezone_body_2=§7Ofset: §bUTC%2$s
+ft:report.timezone_body_3=§r
+ft:report.timezone_body_4=§7Aşağıdaki seçeneklerden birini seçin:
+ft:report.timezone_change=Saat Dilimini Değiştir
+ft:report.timezone_about=Hakkında
+ft:report.timezone_back=Geri
+ft:report.timezone_change_title=SAAT DİLİMİ DEĞİŞTİR
+ft:report.timezone_select=§7Birini seçin Saat dilimi:
+ft:report.timezone_current=Mevcut
+ft:report.timezone_about_title=SAAT DİLİMİ HAKKINDA
+ft:report.timezone_about_body=§6Saat Dilimi Ayarları
+ft:report.timezone_about_body_2=§r
+ft:report.timezone_about_body_3=§fMevcut saat dilimi: §e%1$s
+ft:report.timezone_about_body_4=§fOfset: §bUTC%2$s
+ft:report.timezone_about_body_5=§r
+ft:report.timezone_about_body_6=§7Rapor zamanları bu saat dilimini kullanır.
+
+ft:report.timezone_about_body_7=Ayarlardan değiştirebilirsiniz.
+
+ft:report.admin_notification_title=§l§6[RAPOR SİSTEMİ]§r §eYeni rapor alındı!
+
+ft:report.admin_notification_header=§7Rapor Detayları:
+ft:report.admin_notification_reporter=§7Rapor Eden: §f%1$s
+ft:report.admin_notification_reported=§7Bildirilen: §f%1$s
+ft:report.admin_notification_severity=§7Ciddiyet: §c%1$s/10
+ft:report.admin_notification_time=§7Zaman: §f%1$s
+ft:report.admin_notification_reasons=§7Sebepler: §f%1$s
+ft:report.admin_notification_action=§aRaporları yönetmek için §b/ft:admin§a kullanın
+ft:report.msg_cooldown_seconds=§cLütfen tekrar raporlamadan önce %1$s saniye bekleyin!
+
+ft:report.msg_cannot_report_self=§cKendinizi raporlayamazsınız!
+
+ft:report.msg_select_reason=§cLütfen en az bir sebep seçin!
+
+ft:report.msg_enable_other=§cLütfen (Diğer davranışı) etkinleştirin!
+
+ft:report.msg_enter_description=§cLütfen bir açıklama girin!
+
+ft:report.msg_describe_player=§cLütfen oyuncuyu tanımlayın!
+
+ft:report.msg_enter_location=§cLütfen onları nerede gördüğünüzü girin!
+
+ft:report.msg_report_submitted=§a%1$s için rapor gönderildi
+ft:report.msg_anonymous_submitted=§aAnonim rapor gönderildi
+ft:report.msg_no_permission=§cİzniniz yok!
+
+ft:report.msg_admin_tag_needed=§cBu komutu kullanmak için 'admin' etiketine ihtiyacınız var!
+
+ft:report.msg_no_reports=§aSistemde rapor yok! ft:report.msg_no_pending=§aBekleyen rapor yok!
+
+ft:report.msg_no_resolved=§aÇözülmüş rapor yok!
+
+ft:report.msg_marked_resolved=§a#%1$s numaralı rapor çözüldü olarak işaretlendi!
+
+ft:report.msg_kicked_player=§aOyuncu %1$s oyundan atıldı!
+
+ft:report.msg_cannot_kick=§cOyuncu %1$s oyundan atılamadı!
+
+ft:report.msg_deleted_report=§a#%1$s numaralı rapor silindi!
+
+ft:report.msg_timezone_changed=§a✓ Saat dilimi şu şekilde değiştirildi: §e%1$s

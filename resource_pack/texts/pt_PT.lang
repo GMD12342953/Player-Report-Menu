@@ -1,0 +1,151 @@
+ft:report.welcome=§eObrigado pela instalação do §6Player Report Menu, criado por GMD12342953, Huyfast!
+ft:report.cmd_report=Denunciar um jogador
+ft:report.cmd_admin=Ferramentas de administrador
+ft:report.cmd_reset=Apagar todos os dados da denúncia (apenas administrador)
+ft:report.anonymous=Anónimo
+ft:report.report_title=DENUNCIAR JOGADOR
+ft:report.report_player_select=Selecione o jogador que pretende denunciar:
+ft:report.forgot_name_option=Não me lembro do nome
+ft:report.report_reason_hack=Utilizar software de hack ou batota
+ft:report.report_reason_exploit=Explorar bugs do jogo
+ft:report.report_reason_spam=Spam ou linguagem ofensiva
+ft:report.report_reason_ads=Publicidade
+ft:report.report_reason_impersonation=Impersonação
+ft:report.report_reason_skin=Conteúdo impróprio skin
+ft:report.report_reason_other=Outro comportamento inadequado
+ft:report.report_description_label=Descreva o comportamento inadequado:
+ft:report.report_description_placeholder=Activar (Outro comportamento) ao escrever!
+
+ft:report.report_severity_label=Nível de gravidade
+ft:report.report_submit=Enviar denúncia
+ft:report.forgot_title=DENUNCIAR JOGADOR
+ft:report.forgot_desc_label=Descreva o jogador que pretende denunciar:
+ft:report.forgot_desc_placeholder=Exemplo: Pele, Cabelo, Roupa, Cor principal, ...
+ft:report.forgot_cape=Este jogador possui uma capa/acessório para as costas?
+
+ft:report.forgot_animated=Este jogador possui uma skin animada?
+ft:report.forgot_location_label=Onde viste aquele jogador?
+
+ft:report.forgot_location_placeholder=Exemplo: Lobby, Loja, Jogo, ...
+ft:report.admin_title=MENU DO ADMINISTRADOR
+ft:report.admin_kick=Expulsar
+ft:report.admin_track=Rastrear
+ft:report.admin_reports=Relatórios de Jogadores
+ft:report.admin_settings=Definições
+ft:report.admin_betakill=BETAKILL
+ft:report.betakill_choose=Escolher Jogador
+ft:report.betakill_submit=Enviar
+ft:report.kick_title=EXPULSAR JOGADOR
+ft:report.kick_select=Selecionar jogador
+ft:report.kick_reason=Introduza o motivo:
+ft:report.kick_reason_placeholder=Introduza aqui...
+ft:report.kick_no_players=§cNenhum jogador disponível para expulsar!
+
+ft:report.track_title=REPRODUTOR DE FAIXA
+ft:report.track_select=Selecionar leitor
+ft:report.track_no_players=§cNenhum leitor disponível para reproduzir!
+ft:report.manage_title=GERIR RELATÓRIOS
+ft:report.manage_body=Relatórios pendentes de %1$s/%2$s
+ft:report.manage_body_2=§7Selecione um relatório para visualizar os detalhes:
+ft:report.manage_view_all=VER TODOS OS RELATÓRIOS
+ft:report.manage_exit=SAIR
+ft:report.details_title=RELATÓRIO Nº %1$s
+ft:report.details_reporter=Relator
+ft:report.details_reported=Jogador Denunciado
+ft:report.details_time=Hora
+ft:report.details_severity=Gravidade
+ft:report.details_reasons=Motivos
+ft:report.details_description=Descrição do jogador
+ft:report.details_location=Visto em
+ft:report.details_cape=Possui capa
+ft:report.details_animated=Possui animação skin
+ft:report.details_status=Estado
+ft:report.details_pending=Pendente
+ft:report.details_resolved=Resolvido
+ft:report.details_resolved_by=Resolvido por
+ft:report.details_resolved_at=Resolvido em
+ft:report.details_action_resolve=RESOLVER
+ft:report.details_action_kick=EXCLUIR
+ft:report.details_action_delete=EXCLUIR RELATÓRIO
+ft:report.details_back=VOLTAR
+ft:report.delete_confirm_title=EXCLUIR RELATÓRIO #%1$s
+ft:report.delete_confirm_body=§cApagar este relatório?
+
+ft:report.delete_confirm_body_2=§r
+ft:report.delete_confirm_body_3=§fJogador denunciado: §e%1$s
+ft:report.delete_confirm_body_4=§fMotivos: §e%2$s
+ft:report.delete_confirm_body_5=§r
+ft:report.delete_confirm_body_6=§cEsta ação não pode ser anulada!
+ft:report.delete_confirm_yes=SIM, APAGAR RELATÓRIO
+ft:report.delete_confirm_no=NÃO, VOLTAR
+ft:report.viewall_title=TODOS OS RELATÓRIOS
+ft:report.viewall_body=§eTotal de relatórios: %1$s
+ft:report.viewall_body_2=§7Selecione para visualizar:
+ft:report.viewall_pending=PENDENTES
+ft:report.viewall_resolved=RESOLVIDOS
+ft:report.viewall_by_player=POR JOGADOR
+ft:report.viewall_back=VOLTAR
+ft:report.playerlist_title=RELATÓRIOS POR JOGADOR
+ft:report.playerlist_body=§eTotal: %1$s jogadores
+ft:report.playerlist_body_2=§7Selecione para visualizar os detalhes:
+ft:report.playerlist_item=§7%1$s relatórios (%2$s pendentes)
+ft:report.timezone_title=DEFINIÇÕES DE FUSO HORÁRIO
+ft:report.timezone_body=§7Fuso horário actual: §e%1$s
+ft:report.timezone_body_2=§7Deslocamento: §bUTC%2$s
+ft:report.timezone_body_3=§r
+ft:report.timezone_body_4=§7Selecione uma opção abaixo:
+ft:report.timezone_change=Alterar fuso horário
+ft:report.timezone_about=Sobre
+ft:report.timezone_back=Voltar
+ft:report.timezone_change_title=ALTERAR FUSO HORÁRIO
+ft:report.timezone_select=§7Selecione um fuso horário:
+ft:report.timezone_current=Atual
+ft:report.timezone_about_title=SOBRE FUSO HORÁRIO
+ft:report.timezone_about_body=§6Definições de fuso horário
+ft:report.timezone_about_body_2=§r
+ft:report.timezone_about_body_3=§fFuso horário actual: §e%1$s
+ft:report.timezone_about_body_4=§fDeslocamento: §bUTC%2$s
+ft:report.timezone_about_body_5=§r
+ft:report.timezone_about_body_6=§7Os horários dos relatórios utilizam este fuso horário.
+
+ft:report.timezone_about_body_7=Pode alterá-lo nas definições.
+
+ft:report.admin_notification_title=§l§6[SISTEMA DE RELATÓRIOS]§r §eNovo relatório recebido!
+ft:report.admin_notification_header=§7Detalhes do relatório:
+ft:report.admin_notification_reporter=§7Relator: §f%1$s
+ft:report.admin_notification_reported=§7Relatado: §f%1$s
+ft:report.admin_notification_severity=§7Gravidade: §c%1$s/10
+ft:report.admin_notification_time=§7Tempo: §f%1$s
+ft:report.admin_notification_reasons=§7Motivos: §f%1$s
+ft:report.admin_notification_action=§aUtilize §b/ft:admin§a para gerir relatórios
+ft:report.msg_cooldown_seconds=§cAguarde %1$s segundos antes de voltar a reportar!
+
+ft:report.msg_cannot_report_self=§cNão pode denunciar-se!
+
+ft:report.msg_select_reason=§cSelecione pelo menos um motivo!
+ft:report.msg_enable_other=§cPor favor, ative (Outro comportamento)!
+ft:report.msg_enter_description=§cPor favor, introduza uma descrição!
+
+ft:report.msg_describe_player=§cPor favor, descreva o jogador!
+
+ft:report.msg_enter_location=§cPor favor, diga onde o viu!
+
+ft:report.msg_report_submitted=§aRelatório para %1$s enviado
+ft:report.msg_anonymous_submitted=§aRelatório anónimo enviado
+ft:report.msg_no_permission=§cNão tem permissão!
+
+ft:report.msg_admin_tag_needed=§cNecessita da tag 'admin' para utilizar este comando!
+
+ft:report.msg_no_reports=§aNenhum relatório no sistema! ft:report.msg_no_pending=§aNenhum relatório pendente!
+
+ft:report.msg_no_resolved=§aNenhum relatório resolvido!
+
+ft:report.msg_marked_resolved=§aRelatório nº %1$s marcado como resolvido!
+
+ft:report.msg_kicked_player=§aJogador %1$s expulso!
+
+ft:report.msg_cannot_kick=§cNão foi possível expulsar o jogador %1$s!
+
+ft:report.msg_deleted_report=§aRelatório nº %1$s eliminado!
+
+ft:report.msg_timezone_changed=§a✓ Fuso horário alterado para: §e%1$s

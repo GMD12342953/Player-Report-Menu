@@ -1,0 +1,160 @@
+ft:report.welcome=§eBedankt voor het installeren van §6Player Report Menu van GMD12342953, Huyfast!
+
+ft:report.cmd_report=Een speler rapporteren
+ft:report.cmd_admin=Beheertools
+ft:report.cmd_reset=Alle rapportgegevens verwijderen (alleen beheerders)
+ft:report.anonymous=Anoniem
+ft:report.report_title=SPELER RAPPORTEREN
+ft:report.report_player_select=Selecteer de speler die u wilt rapporteren:
+ft:report.forgot_name_option=Ik weet de naam niet meer
+ft:report.report_reason_hack=Gebruik van hacksoftware of valsspelen
+ft:report.report_reason_exploit=Misbruik maken van gamefouten
+ft:report.report_reason_spam=Spammen of aanstootgevend taalgebruik
+ft:report.report_reason_ads=Reclame
+ft:report.report_reason_impersonation=Imitatie
+ft:report.report_reason_skin=Ongepast huid
+ft:report.report_reason_other=Ander ongepast gedrag
+ft:report.report_description_label=Beschrijf het ongepaste gedrag:
+ft:report.report_description_placeholder=Schakel (Ander gedrag) in tijdens het schrijven!
+
+ft:report.report_severity_label=Ernstniveau
+ft:report.report_submit=Rapport indienen
+ft:report.forgot_title=SPELER RAPPORTEREN
+ft:report.forgot_desc_label=Beschrijf de speler die je wilt rapporteren:
+ft:report.forgot_desc_placeholder=Voorbeeld: Huidskleur, Haar, Kleding, Hoofdkleur, ...
+ft:report.forgot_cape=Heeft die speler een cape/rugaccessoire?
+
+ft:report.forgot_animated=Heeft die speler een geanimeerde huidskleur?
+
+ft:report.forgot_location_label=Waar heb je die speler gezien?
+
+ft:report.forgot_location_placeholder=Voorbeeld: Lobby, Winkel, Spel, ...
+ft:report.admin_title=BEHEERDERSMENU
+ft:report.admin_kick=Verwijderen
+ft:report.admin_track=Volgen
+ft:report.admin_reports=Spelerrapporten
+ft:report.admin_settings=Instellingen
+ft:report.admin_betakill=BETAKILL
+ft:report.betakill_choose=Speler kiezen
+ft:report.betakill_submit=Verzenden
+ft:report.kick_title=SPELER VERWIJDEREN
+ft:report.kick_select=Selecteer speler
+ft:report.kick_reason=Voer reden in:
+ft:report.kick_reason_placeholder=Typ hier...
+ft:report.kick_no_players=§cGeen spelers beschikbaar om te verwijderen!
+
+ft:report.track_title=SPELERS OPNEMEN
+ft:report.track_select=Selecteer speler
+ft:report.track_no_players=§cGeen spelers beschikbaar om op te nemen!
+
+ft:report.manage_title=RAPPORTEN BEHEREN
+ft:report.manage_body=%1$s/%2$s rapporten in behandeling
+ft:report.manage_body_2=§7Selecteer een rapport om de details te bekijken:
+ft:report.manage_view_all=ALLE RAPPORTEN BEKIJKEN
+ft:report.manage_exit=AFSLUITEN
+ft:report.details_title=RAPPORT #%1$s
+ft:report.details_reporter=Melder
+ft:report.details_reported=Gerapporteerde speler
+ft:report.details_time=Tijd
+ft:report.details_severity=Ernst
+ft:report.details_reasons=Redenen
+ft:report.details_description=Spelerbeschrijving
+ft:report.details_location=Gezien op
+ft:report.details_cape=Heeft een cape
+ft:report.details_animated=Heeft een animatie huid
+ft:report.details_status=Status
+ft:report.details_pending=In behandeling
+ft:report.details_resolved=Opgelost
+ft:report.details_resolved_by=Opgelost door
+ft:report.details_resolved_at=Opgelost op
+ft:report.details_action_resolve=OPLOSSEN
+ft:report.details_action_kick=VERWIJDEREN
+ft:report.details_action_delete=RAPPORT VERWIJDEREN
+ft:report.details_back=TERUG
+ft:report.delete_confirm_title=RAPPORT VERWIJDEREN #%1$s
+ft:report.delete_confirm_body=§cDit rapport verwijderen?
+
+ft:report.delete_confirm_body_2=§r
+ft:report.delete_confirm_body_3=§fGerapporteerde speler: §e%1$s
+ft:report.delete_confirm_body_4=§fRedenen: §e%2$s
+ft:report.delete_confirm_body_5=§r
+ft:report.delete_confirm_body_6=§cDit kan niet ongedaan gemaakt worden!
+
+ft:report.delete_confirm_yes=JA, RAPPORT VERWIJDEREN
+ft:report.delete_confirm_no=NEE, TERUGGAAN
+ft:report.viewall_title=ALLE RAPPORTEN
+ft:report.viewall_body=§eTotaal aantal rapporten: %1$s
+ft:report.viewall_body_2=§7Selecteer om te bekijken:
+ft:report.viewall_pending=IN AFWACHTING
+ft:report.viewall_resolved=OPGELOST
+ft:report.viewall_by_player=PER SPELER
+ft:report.viewall_back=TERUG
+ft:report.playerlist_title=RAPPORTEN PER SPELER
+ft:report.playerlist_body=§eTotaal: %1$s spelers
+ft:report.playerlist_body_2=§7Selecteer om details te bekijken:
+ft:report.playerlist_item=§7%1$s rapporten (%2$s) (in afwachting)
+ft:report.timezone_title=TIJDZONE-INSTELLINGEN
+ft:report.timezone_body=§7Huidige tijdzone: §e%1$s
+ft:report.timezone_body_2=§7Offset: §bUTC%2$s
+ft:report.timezone_body_3=§r
+ft:report.timezone_body_4=§7Selecteer een optie hieronder:
+ft:report.timezone_change=Tijdzone wijzigen
+ft:report.timezone_about=Over
+ft:report.timezone_back=Terug
+ft:report.timezone_change_title=TIJDZONE WIJZIGEN
+ft:report.timezone_select=§7Selecteer een tijdzone:
+ft:report.timezone_current=Huidig
+ft:report.timezone_about_title=OVER TIJDZONE
+ft:report.timezone_about_body=§6Tijdzone Instellingen
+ft:report.timezone_about_body_2=§r
+ft:report.timezone_about_body_3=§fHuidige tijdzone: §e%1$s
+ft:report.timezone_about_body_4=§fOffset: §bUTC%2$s
+ft:report.timezone_about_body_5=§r
+ft:report.timezone_about_body_6=§7Rapporttijden gebruiken deze tijdzone.
+
+ft:report.timezone_about_body_7=U kunt dit wijzigen in de instellingen.
+
+ft:report.admin_notification_title=§l§6[RAPPORTAGESYSTEEM]§r §eNieuw rapport ontvangen!
+
+ft:report.admin_notification_header=§7Rapportdetails:
+ft:report.admin_notification_reporter=§7Rapporteur: §f%1$s
+ft:report.admin_notification_reported=§7Gerapporteerd: §f%1$s
+ft:report.admin_notification_severity=§7Ernst: §c%1$s/10
+ft:report.admin_notification_time=§7Tijd: §f%1$s
+ft:report.admin_notification_reasons=§7Redenen: §f%1$s
+ft:report.admin_notification_action=§aGebruik §b/ft:admin§a om meldingen te beheren
+ft:report.msg_cooldown_seconds=§cWacht %1$s seconden voordat u opnieuw een melding maakt!
+
+ft:report.msg_cannot_report_self=§cU kunt uzelf niet melden!
+
+ft:report.msg_select_reason=§cSelecteer ten minste één reden!
+
+ft:report.msg_enable_other=§cSchakel (Ander gedrag) in!
+
+ft:report.msg_enter_description=§cVoer een beschrijving in!
+
+ft:report.msg_describe_player=§cBeschrijf de speler!
+
+ft:report.msg_enter_location=§cVoer in waar je ze hebt gezien!
+
+ft:report.msg_report_submitted=§aRapport voor %1$s ingediend
+ft:report.msg_anonymous_submitted=§aAnoniem rapport ingediend
+ft:report.msg_no_permission=§cJe hebt geen toestemming!
+
+ft:report.msg_admin_tag_needed=§cJe hebt de tag 'admin' nodig om deze opdracht te gebruiken!
+
+ft:report.msg_no_reports=§aGeen rapporten in het systeem!
+
+ft:report.msg_no_pending=§aGeen openstaande meldingen!
+
+ft:report.msg_no_resolved=§aGeen opgeloste meldingen!
+
+ft:report.msg_marked_resolved=§aMelding #%1$s als opgelost gemarkeerd!
+
+ft:report.msg_kicked_player=§aSpeler %1$s verwijderd!
+
+ft:report.msg_cannot_kick=§cSpeler %1$s kon niet worden verwijderd!
+
+ft:report.msg_deleted_report=§aMelding #%1$s verwijderd!
+
+ft:report.msg_timezone_changed=§a✓ Tijdzone gewijzigd naar: §e%1$s

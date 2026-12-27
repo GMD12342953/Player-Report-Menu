@@ -1,0 +1,158 @@
+ft:report.welcome=§Спасибо за установку §6Player Report Menu от GMD12342953, Huyfast!
+
+ft:report.cmd_report=Сообщить о игроке
+ft:report.cmd_admin=Инструменты администратора
+ft:report.cmd_reset=Удалить все данные отчета (только для администратора)
+ft:report.anonymous=Анонимный
+ft:report.report_title=СООБЩИТЬ ОБ ИГРОКЕ
+ft:report.report_player_select=Выберите игрока, о котором хотите сообщить:
+ft:report.forgot_name_option=Я не помню имя
+ft:report.report_reason_hack=Использование чит-программ или мошенничество
+ft:report.report_reason_exploit=Использование игровых багов
+ft:report.report_reason_spam=Спам или оскорбления язык
+ft:report.report_reason_ads=Реклама
+ft:report.report_reason_impersonation=Имитация личности
+ft:report.report_reason_skin=Неподходящий скин
+ft:report.report_reason_other=Другое неподобающее поведение
+ft:report.report_description_label=Опишите неподобающее поведение:
+ft:report.report_description_placeholder=Включить (Другое поведение) при написании!
+
+ft:report.report_severity_label=Уровень серьезности
+ft:report.report_submit=Отправить отчет
+ft:report.forgot_title=СООБЩИТЬ ОБ ИГРОКЕ
+ft:report.forgot_desc_label=Опишите игрока, о котором хотите сообщить:
+ft:report.forgot_desc_placeholder=Пример: Скин, Волосы, Одежда, Основной цвет, ...
+ft:report.forgot_cape=Есть ли у этого игрока плащ/аксессуар на спину?
+
+ft:report.forgot_animated=Есть ли у этого игрока анимированный скин?
+
+ft:report.forgot_location_label=Где вы видели этого игрока?
+
+ft:report.forgot_location_placeholder=Пример: Лобби, Магазин, Игра, ...
+ft:report.admin_title=МЕНЮ АДМИНИСТРАТОРА
+ft:report.admin_kick=Исключить
+ft:report.admin_track=Отслеживать
+ft:report.admin_reports=Отчеты по игрокам
+ft:report.admin_settings=Настройки
+ft:report.admin_betakill=УБИТЬ ИГРОКА
+ft:report.betakill_choose=Выбрать игрока
+ft:report.betakill_submit=Отправить
+ft:report.kick_title=ИСКЛЮЧИТЬ ИГРОКА
+ft:report.kick_select=Выбрать игрока
+ft:report.kick_reason=Укажите причину:
+ft:report.kick_reason_placeholder=Введите здесь...
+ft:report.kick_no_players=§cНет доступных игроков для исключения!
+
+ft:report.track_title=ОТСЛЕЖИВАТЬ ИГРОКА
+ft:report.track_select=Выберите игрока
+ft:report.track_no_players=§cНет доступных для отслеживания игроков!
+
+ft:report.manage_title=УПРАВЛЕНИЕ ОТЧЕТАМИ
+ft:report.manage_body=%1$s/%2$s ожидающие отчеты
+ft:report.manage_body_2=§7Выберите отчет для просмотра подробностей:
+ft:report.manage_view_all=ПРОСМОТР ВСЕХ ОТЧЕТОВ
+ft:report.manage_exit=ВЫХОД
+ft:report.details_title=ОТЧЕТ №%1$s
+ft:report.details_reporter=Отчетчик
+ft:report.details_reported=Сообщенный игрок
+ft:report.details_time=Время
+ft:report.details_severity=Серьезность
+ft:report.details_reasons=Причины
+ft:report.details_description=Описание игрока
+ft:report.details_location=Замечен в
+ft:report.details_cape=Имеет плащ
+ft:report.details_animated=Имеет анимированный скин
+ft:report.details_status=Статус
+ft:report.details_pending=Ожидание
+ft:report.details_resolved=Решено
+ft:report.details_resolved_by=Решено к
+ft:report.details_resolved_at=Решено в
+ft:report.details_action_resolve=РЕШЕНО
+ft:report.details_action_kick=ОТКЛЮЧИТЬ
+ft:report.details_action_delete=УДАЛИТЬ ОТЧЕТ
+ft:report.details_back=НАЗАД
+ft:report.delete_confirm_title=УДАЛИТЬ ОТЧЕТ #%1$s
+ft:report.delete_confirm_body=§cУдалить этот отчет?
+
+ft:report.delete_confirm_body_2=§r
+ft:report.delete_confirm_body_3=§fReported Player: §e%1$s
+ft:report.delete_confirm_body_4=§fReasons: §e%2$s
+ft:report.delete_confirm_body_5=§r
+ft:report.delete_confirm_body_6=§cThis cannot be undo!
+
+ft:report.delete_confirm_yes=ДА, УДАЛИТЬ ОТЧЕТ
+ft:report.delete_confirm_no=НЕТ, НАЗАД
+ft:report.viewall_title=ВСЕ ОТЧЕТЫ
+ft:report.viewall_body=§Всего отчетов: %1$s
+ft:report.viewall_body_2=§7Выберите для просмотра:
+ft:report.viewall_pending=ОЖИДАЕТСЯ
+ft:report.viewall_resolved=РЕШЕНО
+ft:report.viewall_by_player=ПО ИГРОКУ
+ft:report.viewall_back=НАЗАД
+ft:report.playerlist_title=ОТЧЕТЫ ПО ИГРОКУ
+ft:report.playerlist_body=§Всего: %1$s игроков
+ft:report.playerlist_body_2=§7Выберите для просмотра подробности:
+ft:report.playerlist_item=§7%1$s отчетов (%2$s в ожидании)
+ft:report.timezone_title=НАСТРОЙКИ ЧАСОВОГО ПОЯСА
+ft:report.timezone_body=§7Текущий часовой пояс: §e%1$s
+ft:report.timezone_body_2=§7Смещение: §bUTC%2$s
+ft:report.timezone_body_3=§r
+ft:report.timezone_body_4=§7Выберите один из вариантов ниже:
+ft:report.timezone_change=Изменить часовой пояс
+ft:report.timezone_about=О нас
+ft:report.timezone_back=Назад
+ft:report.timezone_change_title=ИЗМЕНИТЬ ЧАСОВОЙ ПОЯС
+ft:report.timezone_select=§7Выберите часовой пояс:
+ft:report.timezone_current=Текущий
+ft:report.timezone_about_title=О ЧАСОВОМ ПОЯСЕ
+ft:report.timezone_about_body=§6Настройки часового пояса
+ft:report.timezone_about_body_2=§r
+ft:report.timezone_about_body_3=§fТекущий часовой пояс: §e%1$s
+ft:report.timezone_about_body_4=§fСмещение: §bUTC%2$s
+ft:report.timezone_about_body_5=§r
+ft:report.timezone_about_body_6=§7Время отчетов использует этот часовой пояс.
+
+ft:report.timezone_about_body_7=Вы можете изменить его в настройках.
+
+ft:report.admin_notification_title=§l§6[СИСТЕМА ОТЧЕТОВ]§r §eПолучен новый отчет!
+
+ft:report.admin_notification_header=§7Подробности отчета:
+ft:report.admin_notification_reporter=§7Автор отчета: §f%1$s
+ft:report.admin_notification_reported=§7Сообщено: §f%1$s
+ft:report.admin_notification_severity=§7Серьезность: §c%1$s/10
+ft:report.admin_notification_time=§7Время: §f%1$s
+ft:report.admin_notification_reasons=§7Причины: §f%1$s
+ft:report.admin_notification_action=§aИспользуйте §b/ft:admin§a для управления сообщениями
+ft:report.msg_cooldown_seconds=§cПожалуйста, подождите %1$s секунд, прежде чем снова отправлять сообщение!
+
+ft:report.msg_cannot_report_self=§cВы не можете отправить сообщение о себе!
+
+ft:report.msg_select_reason=§cПожалуйста, выберите хотя бы одну причину!
+
+ft:report.msg_enable_other=§cПожалуйста, включите (Другое поведение)!
+
+ft:report.msg_enter_description=§cПожалуйста, введите описание!
+
+ft:report.msg_describe_player=§cПожалуйста, опишите игрока!
+
+ft:report.msg_enter_location=§cПожалуйста, укажите, где вы их видели!
+
+ft:report.msg_report_submitted=§aОтправлен отчет для %1$s
+ft:report.msg_anonymous_submitted=§aОтправлен анонимный отчет
+ft:report.msg_no_permission=§cУ вас нет разрешения!
+
+ft:report.msg_admin_tag_needed=§cДля использования этой команды вам необходим тег 'admin'!
+
+ft:report.msg_no_reports=§aВ системе нет отчетов! ft:report.msg_no_pending=§aНет ожидающих отчетов!
+
+ft:report.msg_no_resolved=§aНет решенных отчетов!
+
+ft:report.msg_marked_resolved=§aОтчет № %1$s отмечен как решенный!
+
+ft:report.msg_kicked_player=§aИгрок %1$s исключен!
+
+ft:report.msg_cannot_kick=§cНе удалось исключить игрока %1$s!
+
+ft:report.msg_deleted_report=§aОтчет № %1$s удален!
+
+ft:report.msg_timezone_changed=§a✓ Часовой пояс изменен на: §e%1$s
